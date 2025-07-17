@@ -1,4 +1,11 @@
-#Component Toolboxes
+# Porting inxware
+inxware is provided with a HAL for different underlying architectures and operating systems for all the majot platforms.
+Example configurations for specific variants and boards are provided and can be extended by users.
+ 
+# Building Components
+New inxware components an be designed using the graphical editor pluging for eclipse, which generates the components description file (CDF) used by the Lucid no-code environment and the skeleton C code to implement the function block.  
+
+# Component Toolboxes
 - Core
    - Event Handling
    - Boolean Logic
