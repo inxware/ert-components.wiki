@@ -1,4 +1,4 @@
-    <div class="page_container">
+<div class="page_container">
       <div id="toc_container"> <span class="toc_span">FIFO Boolean</span>
         <!--these display in reverse order because they use float:right--> <span
 
@@ -172,6 +172,6 @@
             <td> All. </td>
           </tr>
         </tbody>
-      </table>
-    </div>
+  </table>
+</div>
 
