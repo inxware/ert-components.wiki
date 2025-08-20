@@ -1,0 +1,94 @@
+<div class="page_container">
+<div id="toc_container">
+<span class="toc_span">ApplicationRun</span>
+<span class="toc_span_items"><a href="#misc">Misc &#8595;</a></span>
+<span class="toc_span_items"><a href="#parameters">Params &#8595;</a></span>
+<span class="toc_span_items"><a href="#ports">Ports &#8595;</a></span>
+</div>
+
+<p class="component">This component runs a specified application on the system. It provides an interface to start an application and reports back the status of the attempt, including success or error.</p>
+
+<div class="section_heading">
+<span class="toc_span" id="parameters">Parameters</span>
+<div class="toc_span_items">
+<a href="#misc">Misc &#8595;</a>
+<a href="#ports">Ports &#8595;</a>
+<a href="#toc_container">Top &#8593;</a>
+</div>
+</div>
+
+<div class="section_heading">
+<span class="toc_span" id="ports">Ports</span>
+<div class="toc_span_items">
+<a href="#parameters">Params &#8593;</a>
+<a href="#misc">Misc &#8595;</a>
+<a href="#toc_container">Top &#8593;</a>
+</div>
+</div>
+<table class="table">
+<tbody>
+<tr>
+<th>In Ev.</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="ports"><a name="[In]Run App">Run App</a></td>
+<td>The event to attempt running the application.</td>
+</tr>
+<tr>
+<th>Data In</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="ports"><a name="[In]Name">Name</a></td>
+<td>The name of the application that will be run.</td>
+</tr>
+<tr>
+<th>Out Ev.</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="ports"><a name="[Out]---">---</a></td>
+<td>Outputs an event when the app begins to run.</td>
+</tr>
+<tr>
+<td class="ports"><a name="[Out]error">error</a></td>
+<td>Outputs an event if there is an error running the application.</td>
+</tr>
+</tbody>
+</table>
+
+<div class="section_heading">
+<span class="toc_span" id="misc">Misc</span>
+<span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span>
+<span class="toc_span_items"><a href="#ports">Ports &#8593;</a></span>
+<span class="toc_span_items"><a href="#parameters">Params &#8593;</a></span>
+</div>
+<table>
+<tbody>
+<tr class="fsm_row">
+<td style="width:90px;"><b>State Machine</b></td>
+<td colspan="5">Stateless</td>
+</tr>
+<tr>
+<td class="heading-cell"><b>Toolbox</b></td>
+<td>System/Local</td>
+<td class="heading-cell"><b>Version</b></td>
+<td>v2.1</td>
+</tr>
+<tr>
+<td class="heading-cell"><b>Licence Type</b></td>
+<td>MPL2.0</td>
+<td class="heading-cell"><b>Component Supplier</b></td>
+<td><a href="http://www.inx-systems.net" target="_blank">inx ltd.</a></td>
+</tr>
+<tr>
+<td class="heading-cell"><b>Minimum DCC</b></td>
+<td>A0000</td>
+<td class="heading-cell"><b>Profiles</b></td>
+<td>All</td>
+</tr>
+</tbody>
+</table>
+</div>
+

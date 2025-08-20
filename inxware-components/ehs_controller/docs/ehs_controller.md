@@ -1,0 +1,127 @@
+<div class="page_container">
+<div id="toc_container">
+<span class="toc_span">Runtime Control</span>
+<!--these display in reverse order because they use float:right-->
+<span class="toc_span_items"><a href="#misc">Misc	&darr;</a></span>
+<span class="toc_span_items"><a href="#parameters">Params &darr;</a></span>
+<span class="toc_span_items"><a href="#ports">Ports &darr;</a></span>
+</div>
+
+<!--General Description-->
+<p class="component">
+The Runtime Control function block provides system-level operations to control the current Embedded Human System (EHS) window. This includes the ability to exit the EHS, bring the EHS window to the foreground, or send it to the background. The component is designed to manage the visibility and operational state of the EHS in embedded systems.
+</p>
+
+<!--Parameters - form - short desc: long desc-->
+<div class="section_heading">
+<span id="parameters" class="toc_span">Parameters</span>
+<div class="toc_span_items"><a href="#toc_container">Top &uarr;</a></div>
+<div class="toc_span_items"><a href="#misc">Misc &darr;</a></div>
+<div class="toc_span_items"><a href="#ports">Ports &darr;</a></div>
+</div>
+<table class="table_params">
+<tr>
+<th style="width:60px;">name</th>
+<th>type</th>
+<th>default</th>
+<th>min.</th>
+<th>max.</th>
+<th>description</th>
+</tr>
+<tr>
+<td>n/a</td>
+<td>n/a</td>
+<td>n/a</td>
+<td>n/a</td>
+<td>n/a</td>
+<td>This block does not have configurable parameters.</td>
+</tr>
+</table>
+
+<!--Ports - form - short desc: long desc-->
+<div class="section_heading">
+<span id="ports" class="toc_span">Ports</span>
+<span class="toc_span_items"><a href="#toc_container">Top &uarr;</a></span>
+<span class="toc_span_items"><a href="#misc">Misc &darr;</a></span>
+<span class="toc_span_items"><a href="#parameters">Params &uarr; </a></span>
+</div>
+<table class="table">
+<tr>
+<th>In Ev.</th><th>Description</th>
+</tr>
+<tr>
+<td class="ports"><a name="[In]exit">exit</a></td>
+<td>Event to exit the EHS window.</td>
+</tr>
+<tr>
+<td class="ports"><a name="[In]fore">fore</a></td>
+<td>Event to bring the EHS window to the foreground.</td>
+</tr>
+<tr>
+<td class="ports"><a name="[In]back">back</a></td>
+<td>Event to send the EHS window to the background.</td>
+</tr>
+<tr>
+<th>Data In</th><th>Description</th>
+</tr>
+<tr>
+<th>Data Out</th><th>Description</th>
+</tr>
+<tr>
+<th>Out Ev.</th><th>Description</th>
+</tr>
+<tr>
+<td class="ports"><a name="[Out]error[fore]">error[fore]</a></td>
+<td>Event triggered when an error occurs while bringing the EHS window to the foreground.</td>
+</tr>
+<tr>
+<td class="ports"><a name="[Out]error[back]">error[back]</a></td>
+<td>Event triggered when an error occurs while sending the EHS window to the background.</td>
+</tr>
+<tr>
+<td class="ports"><a name="[Out]error[exit]">error[exit]</a></td>
+<td>Event triggered when an error occurs while attempting to exit the EHS window.</td>
+</tr>
+<tr>
+<td class="ports"><a name="[Out]------[fore]">------[fore]</a></td>
+<td>Event indicating successful completion of moving the EHS window to the foreground.</td>
+</tr>
+<tr>
+<td class="ports"><a name="[Out]------[back]">------[back]</a></td>
+<td>Event indicating successful completion of sending the EHS window to the background.</td>
+</tr>
+</table>
+
+<div class="section_heading">
+<span id="misc" class="toc_span">Misc</span>
+<span class="toc_span_items"><a href="#toc_container">Top &uarr;</a></span>
+<span class="toc_span_items"><a href="#ports">Ports &uarr;</a></span>
+<span class="toc_span_items"><a href="#parameters">Params &uarr; </a></span>
+</div>
+<table>
+<tr class="fsm_row">
+<td style="width:90px;"><b>State Machine</b></td>
+<td colspan="5">None</td>
+</tr>
+<tr>
+<td class="heading-cell"><b>Toolbox</b></td>
+<td>System/Local</td>
+<td class="heading-cell"><b>Version</b></td>
+<td>v1.0</td>
+</tr>
+<tr>
+<td class="heading-cell"><b>Licence Type</b></td>
+<td>MPL2.0</td>
+<td class="heading-cell"><b>Component Supplier</b></td>
+<td><a href="http://www.inx-systems.net" target="_blank">inx ltd.</a></td>
+</tr>
+<tr>
+<td class="heading-cell"><b>Minimum DCC</b></td>
+<td>A0000</td>
+<td class="heading-cell"><b>Profiles</b></td>
+<td>All.</td>
+</tr>
+</table>
+
+</div>
+

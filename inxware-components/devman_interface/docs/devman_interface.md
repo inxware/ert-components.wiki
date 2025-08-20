@@ -1,0 +1,176 @@
+<div class="page_container">
+<div id="toc_container">
+<span class="toc_span">Devman Interface</span>
+<!--these display in reverse order because they use float:right-->
+<span class="toc_span_items"><a href="#misc">Misc &#8595;</a></span>
+<span class="toc_span_items"><a href="#parameters">Params &#8595;</a></span>
+<span class="toc_span_items"><a href="#ports">Ports &#8595;</a></span>
+</div>
+
+<p class="component">
+The Devman Interface component serves as an integration point for device management functionality with the Devman Monitor. It allows the reporting of various data points to a remote server and the retrieval of settings and configurations. It supports functions like sending data, retrieving the server URL, setting the server URL, listening for new configurations, and getting miscellaneous data, providing a comprehensive interface for device management tasks.
+</p>
+
+<!--Parameters - form - short desc: long desc-->
+<div class="section_heading">
+<span id="parameters" class="toc_span">Parameters</span>
+<div class="toc_span_items"><a href="#toc_container">Top &#8593;</a></div>
+<div class="toc_span_items"><a href="#misc">Misc &#8595;</a></div>
+<div class="toc_span_items"><a href="#ports">Ports &#8595;</a></div>
+</div>
+<table class="table_params">
+<tbody>
+<tr>
+<th style="width:60px;">name</th>
+<th>type</th>
+<th>default</th>
+<th>min.</th>
+<th>max.</th>
+<th>description</th>
+</tr>
+<tr>
+<td>App Name</td>
+<td>String</td>
+<td></td>
+<td>0</td>
+<td>0</td>
+<td>Identifies the data service channel.</td>
+</tr>
+<tr>
+<td>Process Name</td>
+<td>String</td>
+<td></td>
+<td>0</td>
+<td>0</td>
+<td>Optional name of another process to monitor.</td>
+</tr>
+</tbody>
+</table>
+
+<!--Ports - form - short desc: long desc-->
+<div class="section_heading">
+<span id="ports" class="toc_span">Ports</span>
+<span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span>
+<span class="toc_span_items"><a href="#misc">Misc &#8595;</a></span>
+<span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span>
+</div>
+<table class="table">
+<tbody>
+<tr>
+<th>In Ev.</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="ports"><a name="[In]send">send</a></td>
+<td>Triggers sending data to the Devman server.</td>
+</tr>
+<tr>
+<td class="ports"><a name="[In]setUrl">Set URL</a></td>
+<td>Sets the server URL for communication.</td>
+</tr>
+<tr>
+<td class="ports"><a name="[In]getServerURL">get URL</a></td>
+<td>Retrieves the current server URL.</td>
+</tr>
+<tr>
+<td class="ports"><a name="[In]listenMisc">listen Misc</a></td>
+<td>Starts listening for new configurations or data from the server.</td>
+</tr>
+<tr>
+<td class="ports"><a name="[In]getAll">get All</a></td>
+<td>Requests all available data from the server.</td>
+</tr>
+<tr>
+<th>Data In</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="ports"><a name="[In]miscInfo">misc. info</a></td>
+<td>Miscellaneous information to be sent to the server.</td>
+</tr>
+<tr>
+<td class="ports"><a name="[In]urlIn">URL</a></td>
+<td>Input for the server URL.</td>
+</tr>
+<tr>
+<th>Data Out</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="ports"><a name="[Out]serverURL">server URL</a></td>
+<td>Current server URL.</td>
+</tr>
+<tr>
+<td class="ports"><a name="[Out]JSON">JSON</a></td>
+<td>JSON data retrieved from the server.</td>
+</tr>
+<tr>
+<td class="ports"><a name="[Out]newJSON">new JSON</a></td>
+<td>New JSON data received from the server.</td>
+</tr>
+<tr>
+<td class="ports"><a name="[Out]connected">connected</a></td>
+<td>Connection status of the server.</td>
+</tr>
+<tr>
+<td class="ports"><a name="[Out]net_error">error</a></td>
+<td>Error code for network status.</td>
+</tr>
+<tr>
+<th>Out Ev.</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="ports"><a name="[Out]sendDone">----</a></td>
+<td>Indicates that data has been successfully sent.</td>
+</tr>
+<tr>
+<td class="ports"><a name="[Out]urlSet">---</a></td>
+<td>Indicates that the server URL has been successfully set.</td>
+</tr>
+<tr>
+<td class="ports"><a name="[Out]getAllDone">---</a></td>
+<td>Indicates that all data has been successfully retrieved.</td>
+</tr>
+<tr>
+<td class="ports"><a name="[Out]new">new</a></td>
+<td>Indicates new data or configuration has been received.</td>
+</tr>
+</tbody>
+</table>
+
+<div class="section_heading">
+<span id="misc" class="toc_span">Misc</span>
+<span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span>
+<span class="toc_span_items"><a href="#ports">Ports &#8593;</a></span>
+<span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span>
+</div>
+<table>
+<tbody>
+<tr class="fsm_row">
+<td style="width:90px;"><b>State Machine</b></td>
+<td colspan="5">None</td>
+</tr>
+<tr>
+<td class="heading-cell"><b>Toolbox</b></td>
+<td>System/Remote</td>
+<td class="heading-cell"><b>Version</b></td>
+<td>v1.0</td>
+</tr>
+<tr>
+<td class="heading-cell"><b>Licence Type</b></td>
+<td>MPL2.0</td>
+<td class="heading-cell"><b>Component Supplier</b></td>
+<td><a href="http://www.inx-systems.net" target="_blank">inx ltd.</a></td>
+</tr>
+<tr>
+<td class="heading-cell"><b>Minimum DCC</b></td>
+<td>A0000</td>
+<td class="heading-cell"><b>Profiles</b></td>
+<td>All.</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+
