@@ -15,8 +15,8 @@
 - [playlist_manager](inxware-components/playlist_manager/docs/help.md) - Play Manager
 
 ## Buffers & Queues
-- [buffer_fifobbq](inxware-components/buffer_fifobbq-docs-help) - FIFO Boolean
-- [buffer_fifoiiq](inxware-components/buffer_fifoiiq-docs-help) - FIFO Integer
+- [buffer_fifobbq](buffer_fifobbq-docs-help) - FIFO Boolean
+- [buffer_fifoiiq](buffer_fifoiiq-docs-help) - FIFO Integer
 - [buffer_fiforrq](inxware-components/buffer_fiforrq/docs/help.md) - FIFO Real
 - [buffer_fifossq](inxware-components/buffer_fifossq/docs/help.md) - FIFO String
 - [buffer_lifobbq](inxware-components/buffer_lifobbq/docs/help.md) - LIFO Boolean
