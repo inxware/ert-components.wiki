@@ -1,4 +1,4 @@
-The ert-component library includes all basic toolboxES and most of the components contained in the advanced toolboxes.
+The ert-component library includes all basic toolboxes and most of the components contained in the advanced toolboxes.
 The platform independe code associated with components is contained in 
 
 `./Common/Components/`
