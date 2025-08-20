@@ -1,13 +1,3 @@
-<html>
-  <head>
-    <meta http-equiv="content-type" content="text/html; charset=windows-1252">
-    <!--place style sheet in the same directory as the help.html for each component, or in any directory up to 3 levels above help.html-->
-    <link rel="StyleSheet" href="iabStyle.css" type="text/css">
-    <link rel="StyleSheet" href="../iabStyle.css" type="text/css">
-    <link rel="StyleSheet" href="../../iabStyle.css" type="text/css">
-    <link rel="StyleSheet" href="../../../iabStyle.css" type="text/css">
-  </head>
-  <body>
     <div class="page_container">
       <div id="toc_container"> <span class="toc_span">FIFO Boolean</span>
         <!--these display in reverse order because they use float:right--> <span
@@ -184,5 +174,4 @@
         </tbody>
       </table>
     </div>
-  </body>
-</html>
+
