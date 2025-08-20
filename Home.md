@@ -1,10 +1,10 @@
 # What is inxware?
 
-**inxware** is a development environment for embedded systems that seperates embedded software from application development.
+**inxware** is a development environment for embedded systems that seperates embedded software development integration from application development and systems engineering.
 
 The platform enables engineers and developers to create sophisticated embedded applications **without the formidable systems integration drag** of conventional embedded programming.
 
->This repository is for those wishing to modify, extend or port the platform to their requiremnts. It is not needed for developing on supported hardware produts.
+>This repository is for those wishing to modify, extend or port the platform to their requiremnts. It is not needed for developing on supported hardware products.
 
 
 inxware is built around the **eRT (event-based RunTime)** system that defines a simple uniform event-based API for software components and simplifies all types of data and control interconnection between components.
