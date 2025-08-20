@@ -2,11 +2,7 @@
 <div id="toc_container"> <span class="toc_span">EventCounterVersatile</span>
 <!--these display in reverse order because they use float:right--> <span
 
-class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a
-
-href="#parameters">Params &#8595;</a></span> <span class="toc_span_items"><a
-
-href="#ports">Ports &#8595;</a></span> </div>
+class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8595;</a></span> <span class="toc_span_items"><a href="#ports">Ports &#8595;</a></span> </div>
 <!--General Description-->
 <p class="component"> This component is used to count events and present
 the count at the data output <a href="#[Out]cnt">[Out]cnt</a>. This is
@@ -63,9 +59,7 @@ maximum threshold then the counter will be set to the maximum threshold
 and similarly if the the counter is less than the new minimum threshold
 then the counter will be set to the minimum threshold. Note that the
 counter value is changed to be within the new thresholds before the
-increment or decrement of its value. For example when the input event <a
-
-href="#[In]inc">[In]inc</a> is triggerred, if the counter value is
+increment or decrement of its value. For example when the input event <a href="#[In]inc">[In]inc</a> is triggerred, if the counter value is
 below the new minimum threshold it will be set to the new minimum
 threshold and before its value is incremented and presented to the data
 output <a href="#[Out]cnt">[Out]cnt</a>. </p>
@@ -134,9 +128,7 @@ is disabled at initialisation time.</td>
 <div class="section_heading"> <span id="ports" class="toc_span">Ports</span>
 <span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span
 
-class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a
-
-href="#parameters">Params &#8593; </a></span> </div>
+class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
 <table class="table">
 <tbody>
 <tr>
@@ -252,9 +244,7 @@ count is less than the maximum threshold.</td>
 <div class="section_heading"> <span id="misc" class="toc_span">Misc</span>
 <span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span
 
-class="toc_span_items"><a href="#ports">Ports &#8593;</a></span> <span class="toc_span_items"><a
-
-href="#parameters">Params &#8593; </a></span> </div>
+class="toc_span_items"><a href="#ports">Ports &#8593;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
 <table>
 <tbody>
 <tr class="fsm_row">

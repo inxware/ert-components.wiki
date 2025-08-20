@@ -2,11 +2,7 @@
 <div id="toc_container"> <span class="toc_span">FILE_ReadOnly_String</span>
 <!--these display in reverse order because they use float:right--> <span
 
-class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a
-
-href="#parameters">Params &#8595;</a></span> <span class="toc_span_items"><a
-
-href="#ports">Ports &#8595;</a></span> </div>
+class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8595;</a></span> <span class="toc_span_items"><a href="#ports">Ports &#8595;</a></span> </div>
 <!--General Description-->
 <p class="component"> This components is used to read string data from a
 file. The data presented to the input port <a href="#[In]path">[In]path</a>
@@ -38,9 +34,7 @@ characters of each data item and discard any additional characters where
 <p class="component"> Each data item is read in one item at a time when
 the input event <a href="#[In]read">[In]read</a> is asserted and the
 data item is presented to the data output <a href="#[Out]data">[Out]data</a>.
-The file must be opened before it can be read using the input event <a
-
-href="#[In]open">[In]open</a>. If there is an error when opening,
+The file must be opened before it can be read using the input event <a href="#[In]open">[In]open</a>. If there is an error when opening,
 closing or reading the file then an error code is presented to the data
 output <a href="#[Out]err%20code">[Out]err code</a> and the
 corresponding error event is asserted. </p>
@@ -97,9 +91,7 @@ the delimiter.</td>
 <div class="section_heading"> <span id="ports" class="toc_span">Ports</span>
 <span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span
 
-class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a
-
-href="#parameters">Params &#8593; </a></span> </div>
+class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
 <table class="table">
 <tbody>
 <tr>
@@ -178,9 +170,7 @@ count is less than the maximum threshold.</td>
 <div class="section_heading"> <span id="misc" class="toc_span">Misc</span>
 <span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span
 
-class="toc_span_items"><a href="#ports">Ports &#8593;</a></span> <span class="toc_span_items"><a
-
-href="#parameters">Params &#8593; </a></span> </div>
+class="toc_span_items"><a href="#ports">Ports &#8593;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
 <table>
 <tbody>
 <tr class="fsm_row">

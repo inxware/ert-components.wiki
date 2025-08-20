@@ -1,11 +1,7 @@
 <div class="page_container">
 <div id="toc_container"> <span class="toc_span">MultiplexOneInputString
 (Latch)</span><span style="font-family: arial;"></span><!--these display in reverse order because they use float:right-->
-<span class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a
-
-href="#parameters">Params &#8595;</a></span> <span class="toc_span_items"><a
-
-href="#ports">Ports &#8595;</a></span> </div>
+<span class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8595;</a></span> <span class="toc_span_items"><a href="#ports">Ports &#8595;</a></span> </div>
 <!--General Description-->
 <p class="component"> This component is used to take one String input and
 save it to present as the event input is asserted.</p>
@@ -33,9 +29,7 @@ this function block is outputted.</p>
 <div class="section_heading"> <span id="ports" class="toc_span">Ports</span>
 <span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span
 
-class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a
-
-href="#parameters">Params &#8593; </a></span> </div>
+class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
 <table class="table">
 <tbody>
 <tr>
@@ -80,9 +74,7 @@ href="#parameters">Params &#8593; </a></span> </div>
 <div class="section_heading"> <span id="misc" class="toc_span">Misc</span>
 <span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span
 
-class="toc_span_items"><a href="#ports">Ports &#8593;</a></span> <span class="toc_span_items"><a
-
-href="#parameters">Params &#8593; </a></span> </div>
+class="toc_span_items"><a href="#ports">Ports &#8593;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
 <table>
 <tbody>
 <tr class="fsm_row">

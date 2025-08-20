@@ -2,11 +2,7 @@
 <div id="toc_container"> <span class="toc_span">Array Bool</span>
 <!--these display in reverse order because they use float:right--> <span
 
-class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a
-
-href="#parameters">Params &#8595;</a></span> <span class="toc_span_items"><a
-
-href="#ports">Ports &#8595;</a></span> </div>
+class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8595;</a></span> <span class="toc_span_items"><a href="#ports">Ports &#8595;</a></span> </div>
 <!--General Description-->
 <p class="component"> This component acts as an array for Boolean data.
 When the input event <a href="#[In]write">[In]write</a> is asserted,
@@ -64,9 +60,7 @@ value for uninitialised values in the array. </p>
 <div class="section_heading"> <span id="ports" class="toc_span">Ports</span>
 <span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span
 
-class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a
-
-href="#parameters">Params &#8593; </a></span> </div>
+class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
 <table class="table">
 <tbody>
 <tr>
@@ -86,9 +80,7 @@ and presents it to the output <a href="#[Out]data">[Out]data.</a></td>
 </tr>
 <tr>
 <td><a name="[In]clear">clear</a></td>
-<td> Input event, clears the array and triggers the output event <a
-
-href="#[Out]clear">[Out]clear</a></td>
+<td> Input event, clears the array and triggers the output event <a href="#[Out]clear">[Out]clear</a></td>
 </tr>
 <tr>
 <th>Data In</th>
@@ -152,9 +144,7 @@ count is less than the maximum threshold.</td>
 <div class="section_heading"> <span id="misc" class="toc_span">Misc</span>
 <span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span
 
-class="toc_span_items"><a href="#ports">Ports &#8593;</a></span> <span class="toc_span_items"><a
-
-href="#parameters">Params &#8593; </a></span> </div>
+class="toc_span_items"><a href="#ports">Ports &#8593;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
 <table>
 <tbody>
 <tr class="fsm_row">

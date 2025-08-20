@@ -1,11 +1,7 @@
 <div class="page_container">
 <div id="toc_container" style="background-color: silver;"> <span class="toc_span">HyperbolicCosineReal
 </span><!--these display in reverse order because they use float:right-->
-<span class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a
-
-href="#parameters">Params &#8595;</a></span> <span class="toc_span_items"><a
-
-href="#ports">Ports &#8595;</a></span> </div>
+<span class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8595;</a></span> <span class="toc_span_items"><a href="#ports">Ports &#8595;</a></span> </div>
 <!--General Description--><br>
 <p class="component">This component performs the cosh function on the
 32-bit floating point input and presents the result to the data output.

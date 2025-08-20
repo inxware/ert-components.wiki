@@ -2,11 +2,7 @@
 <div id="toc_container"> <span class="toc_span">App Info</span>
 <!--these display in reverse order because they use float:right--> <span
 
-class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a
-
-href="#parameters">Params &#8595;</a></span> <span class="toc_span_items"><a
-
-href="#ports">Ports &#8595;</a></span> </div>
+class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8595;</a></span> <span class="toc_span_items"><a href="#ports">Ports &#8595;</a></span> </div>
 <!--General Description-->
 <p class="component"> Returns the app's automatic version number, data
 stamp and given name.</p>
@@ -44,9 +40,7 @@ devman app server or full url dvm:// to get version info.</td>
 <div class="section_heading"> <span id="ports" class="toc_span">Ports</span>
 <span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span
 
-class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a
-
-href="#parameters">Params &#8593; </a></span> </div>
+class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
 <table class="table">
 <tbody>
 <tr>
@@ -125,9 +119,7 @@ href="#parameters">Params &#8593; </a></span> </div>
 <div class="section_heading"> <span id="misc" class="toc_span">Misc</span>
 <span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span
 
-class="toc_span_items"><a href="#ports">Ports &#8593;</a></span> <span class="toc_span_items"><a
-
-href="#parameters">Params &#8593; </a></span> </div>
+class="toc_span_items"><a href="#ports">Ports &#8593;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
 <table>
 <tbody>
 <tr class="fsm_row">
