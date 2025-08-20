@@ -49,9 +49,7 @@ is persistent. </p>
 </table>
 <!--Ports - form - short desc: long desc-->
 <div class="section_heading"> <span id="ports" class="toc_span">Ports</span>
-<span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span
-
-class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
+<span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
 <table class="table">
 <tbody>
 <tr>
@@ -122,9 +120,7 @@ count is less than the maximum threshold.</td>
 </tbody>
 </table>
 <div class="section_heading"> <span id="misc" class="toc_span">Misc</span>
-<span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span
-
-class="toc_span_items"><a href="#ports">Ports &#8593;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
+<span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span class="toc_span_items"><a href="#ports">Ports &#8593;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
 <table>
 <tbody>
 <tr class="fsm_row">

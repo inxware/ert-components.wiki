@@ -98,9 +98,7 @@ class="toc_span">Misc</span> <span class="toc_span_items"><a href="#toc_containe
 <td style="width:90px;"> <b>State Machine</b> </td>
 <td colspan="5"> <span class="fsm_blob">Reset<sub>0</sub></span>
 [inc,dec]&#8594; <span class="fsm_blob">Counting</span>
-[reset]&#8594;&#8592;[inc,dec] <span class="fsm_blob">Reset</span> &#8855;&nbsp; <span
-
-class="fsm_blob">Counting</span> [reset]&#8594;[inc,dec] <span class="fsm_blob">Error</span>
+[reset]&#8594;&#8592;[inc,dec] <span class="fsm_blob">Reset</span> &#8855;&nbsp; <span class="fsm_blob">Counting</span> [reset]&#8594;[inc,dec] <span class="fsm_blob">Error</span>
 [reset]&#8594; <span class="fsm_blob">Reset</span> </td>
 <td> <br>
 </td>

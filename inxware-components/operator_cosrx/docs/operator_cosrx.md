@@ -1,8 +1,6 @@
 <div class="page_container">
 <div id="toc_container" style="background-color: silver;"> <span class="toc_span">CosineReal</span>
-<!--these display in reverse order because they use float:right--> <span
-
-class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8595;</a></span> <span class="toc_span_items"><a href="#ports">Ports &#8595;</a></span> </div>
+<!--these display in reverse order because they use float:right--> <span class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8595;</a></span> <span class="toc_span_items"><a href="#ports">Ports &#8595;</a></span> </div>
 <!--General Description-->
 <p class="component"> This component performs the cos function on the
 32-bit floating point input and presents the result to the data output.
@@ -84,9 +82,7 @@ count is less than the maximum threshold.</td>
 </tbody>
 </table>
 <div class="section_heading"> <span id="misc" class="toc_span">Misc</span>
-<span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span
-
-class="toc_span_items"><a href="#ports">Ports &#8593;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
+<span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span class="toc_span_items"><a href="#ports">Ports &#8593;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
 <table>
 <tbody>
 <tr class="fsm_row">

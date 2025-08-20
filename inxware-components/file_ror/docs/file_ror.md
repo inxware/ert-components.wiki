@@ -1,8 +1,6 @@
 <div class="page_container">
 <div id="toc_container"> <span class="toc_span">FILE_ReadOnly_Real</span>
-<!--these display in reverse order because they use float:right--> <span
-
-class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8595;</a></span> <span class="toc_span_items"><a href="#ports">Ports &#8595;</a></span> </div>
+<!--these display in reverse order because they use float:right--> <span class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8595;</a></span> <span class="toc_span_items"><a href="#ports">Ports &#8595;</a></span> </div>
 <!--General Description-->
 <p class="component"> This components is used to read 32-bit floating
 point data from a file. The data presented to the input port <a href="#[In]path">[In]path</a>
@@ -89,9 +87,7 @@ the delimiter.</td>
 </table>
 <!--Ports - form - short desc: long desc-->
 <div class="section_heading"> <span id="ports" class="toc_span">Ports</span>
-<span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span
-
-class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
+<span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
 <table class="table">
 <tbody>
 <tr>
@@ -168,9 +164,7 @@ count is less than the maximum threshold.</td>
 </tbody>
 </table>
 <div class="section_heading"> <span id="misc" class="toc_span">Misc</span>
-<span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span
-
-class="toc_span_items"><a href="#ports">Ports &#8593;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
+<span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span class="toc_span_items"><a href="#ports">Ports &#8593;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
 <table>
 <tbody>
 <tr class="fsm_row">

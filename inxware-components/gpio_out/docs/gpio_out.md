@@ -1,9 +1,5 @@
 <div class="page_container">
-<div id="toc_container"> <span class="toc_span"> Gpio Output </span> <span
-
-class="toc_span_items"> <a href="#misc"> Misc &#8595; </a> </span> <span
-
-class="toc_span_items"> <a href="#parameters"> Params &#8595; </a> </span>
+<div id="toc_container"> <span class="toc_span"> Gpio Output </span> <span class="toc_span_items"> <a href="#misc"> Misc &#8595; </a> </span> <span class="toc_span_items"> <a href="#parameters"> Params &#8595; </a> </span>
 <span class="toc_span_items"> <a href="#ports"> Ports &#8595; </a> </span>
 </div>
 <p class="component"> General purpose output block.&nbsp; </p>
@@ -78,9 +74,7 @@ Parameters </span>
 </table>
 <div class="section_heading"> <span class="toc_span" id="ports"> Ports </span>
 <span class="toc_span_items"> <a href="#toc_container"> Top &#8593; </a> </span>
-<span class="toc_span_items"> <a href="#misc"> Misc &#8595; </a> </span> <span
-
-class="toc_span_items"> <a href="#parameters"> Params &#8593; </a> </span>
+<span class="toc_span_items"> <a href="#misc"> Misc &#8595; </a> </span> <span class="toc_span_items"> <a href="#parameters"> Params &#8593; </a> </span>
 </div>
 <table class="table">
 <tbody>
@@ -117,9 +111,7 @@ class="toc_span_items"> <a href="#parameters"> Params &#8593; </a> </span>
 </table>
 <div class="section_heading"> <span class="toc_span" id="misc"> Misc </span>
 <span class="toc_span_items"> <a href="#toc_container"> Top &#8593; </a> </span>
-<span class="toc_span_items"> <a href="#ports"> Ports &#8593; </a> </span> <span
-
-class="toc_span_items"> <a href="#parameters"> Params &#8593; </a> </span>
+<span class="toc_span_items"> <a href="#ports"> Ports &#8593; </a> </span> <span class="toc_span_items"> <a href="#parameters"> Params &#8593; </a> </span>
 </div>
 <table>
 <tbody>

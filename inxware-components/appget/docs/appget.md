@@ -1,8 +1,6 @@
 <div class="page_container" style="font-size: small;">
 <div id="toc_container"> <span class="toc_span">Application Server</span>
-<!--these display in reverse order because they use float:right--> <span
-
-class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8595;</a></span> <span class="toc_span_items"><a href="#ports">Ports &#8595;</a></span> </div>
+<!--these display in reverse order because they use float:right--> <span class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8595;</a></span> <span class="toc_span_items"><a href="#ports">Ports &#8595;</a></span> </div>
 <!--General Description-->
 <p class="component"> <span style="font-family: Helvetica,Arial,sans-serif;">Use
 this component to retrieve a list of applications available on a
@@ -87,9 +85,7 @@ the home app.</td>
 </table>
 <!--Ports - form - short desc: long desc-->
 <div class="section_heading"> <span id="ports" class="toc_span">Ports</span>
-<span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span
-
-class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
+<span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span class="toc_span_items"><a href="#misc">Misc &#8595;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
 <table class="table">
 <tbody>
 <tr>
@@ -155,9 +151,7 @@ list</td>
 </tbody>
 </table>
 <div class="section_heading"> <span id="misc" class="toc_span">Misc</span>
-<span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span
-
-class="toc_span_items"><a href="#ports">Ports &#8593;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
+<span class="toc_span_items"><a href="#toc_container">Top &#8593;</a></span> <span class="toc_span_items"><a href="#ports">Ports &#8593;</a></span> <span class="toc_span_items"><a href="#parameters">Params &#8593; </a></span> </div>
 <table>
 <tbody>
 <tr class="fsm_row">
@@ -165,9 +159,7 @@ class="toc_span_items"><a href="#ports">Ports &#8593;</a></span> <span class="to
 <td colspan="5"> <span class="fsm_blob">state0<sub>0</sub></span>
 [doa,dob]&#8594; <span class="fsm_blob">state1</span> [doc]&#8594;&#8592;[dod,doe]
 <span class="fsm_blob">state2</span> &#8855;&nbsp; <span class="fsm_blob">state1</span>
-[dof]&#8594;[dog,dog] <span class="fsm_blob">state3</span> [doh]&#8594; <span
-
-class="fsm_blob">state5</span> </td>
+[dof]&#8594;[dog,dog] <span class="fsm_blob">state3</span> [doh]&#8594; <span class="fsm_blob">state5</span> </td>
 <td> <br>
 </td>
 <td> <br>
