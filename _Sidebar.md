@@ -2,7 +2,7 @@
 
 # Components Reference Docuentaton
 ## Array & Data Structures
-- [AAANewComponent](inxware-components/AAANewComponent/docs/help.md)
+- [AAANewComponent](inxware-components/AAANewComponent/docs/help)
 - [ArrayBool1](inxware-components/ArrayBool1/docs/help.md) - Array Bool
 - [ArrayInt1](inxware-components/ArrayInt1/docs/help.md) - Array Int
 - [ArrayReal1](inxware-components/ArrayReal1/docs/help.md) - Array Real
@@ -15,8 +15,8 @@
 - [playlist_manager](inxware-components/playlist_manager/docs/help.md) - Play Manager
 
 ## Buffers & Queues
-- [buffer_fifobbq](inxware-components/buffer_fifobbq/docs/help.md) - FIFO Boolean
-- [buffer_fifoiiq](inxware-components/buffer_fifoiiq/docs/help.md) - FIFO Integer
+- [buffer_fifobbq](inxware-components/buffer_fifobbq-docs-help) - FIFO Boolean
+- [buffer_fifoiiq](inxware-components/buffer_fifoiiq-docs-help) - FIFO Integer
 - [buffer_fiforrq](inxware-components/buffer_fiforrq/docs/help.md) - FIFO Real
 - [buffer_fifossq](inxware-components/buffer_fifossq/docs/help.md) - FIFO String
 - [buffer_lifobbq](inxware-components/buffer_lifobbq/docs/help.md) - LIFO Boolean
